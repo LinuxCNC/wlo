@@ -12,7 +12,7 @@ installation.
 
 For alternative installation methods, or instructions on installing these
 files see: 
-[Getting LinuxCNC](http://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
+[Getting LinuxCNC](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
 
 ## LinuxCNC 2.9 Downloads
 
@@ -62,7 +62,7 @@ Note: An active internet connection is needed to install the Debian 13 ISO
 
 The more adventurous can install the Trixie ISO and then install the
 experimental RTAI kernel as described in 
-[2.9 documents](http://linuxcnc.org/docs/2.9/html/getting-started/getting-linuxcnc.html#cha:Installing-RTAI)
+[2.9 documents](https://linuxcnc.org/docs/2.9/html/getting-started/getting-linuxcnc.html#cha:Installing-RTAI)
 The kernel-mode RTAI installation can not be used with Mesa Ethernet-interfaced cards.
 In addition to the RTAI kernel you will also need the rtai-modules package and the linuxcnc package. Both can
 be downloaded by adding the linuxcnc 2.9-rt package repository as described in the link above. 
@@ -77,7 +77,7 @@ The .zip file is directly readable by the [Raspberry Pi imager application](http
 A setup wizard will run on startup to configure username, password, WiFi etc. 
 
 More information on downloading and installing is in the
-[LinuxCNC Documents](http://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
+[LinuxCNC Documents](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
 
 
 ## LinuxCNC Packages

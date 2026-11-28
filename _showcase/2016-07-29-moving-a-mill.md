@@ -11,4 +11,4 @@ should see what's involved in moving a 3000+lb mill.  [Forum thread][forum]
 <iframe src="https://www.youtube.com/embed/qGU7YePm9kc" frameborder="0" width="405" height="344" allowfullscreen></iframe>
 
  [videos]: http://askjerry.info/monster_mill_machine.shtml
- [forum]: http://forum.linuxcnc.org/forum/show-your-stuff/28821-monster-mill-show-and-tell
+ [forum]: https://forum.linuxcnc.org/forum/show-your-stuff/28821-monster-mill-show-and-tell

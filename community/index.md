@@ -22,7 +22,7 @@ CNC topics.
   place to discuss LinuxCNC.
 
 * There is a [users' mailing
-  list](http://lists.sourceforge.net/lists/listinfo/emc-users) hosted
+  list](https://lists.sourceforge.net/lists/listinfo/emc-users) hosted
   and [archived](https://sourceforge.net/p/emc/mailman/emc-users/)
   at SourceForge.
 
@@ -53,7 +53,7 @@ documentation, translation, new drivers and components.
 LinuxCNC](/docs/html/code/contributing-to-linuxcnc.html).
 
 * The primary means of communication is the [developers' mailing
-  list](http://lists.sourceforge.net/lists/listinfo/emc-developers) hosted
+  list](https://lists.sourceforge.net/lists/listinfo/emc-developers) hosted
   and [archived](https://sourceforge.net/p/emc/mailman/emc-developers/)
   at SourceForge.
 

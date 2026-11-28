@@ -23,11 +23,11 @@ so that the conversion script can be improved.
 
 Details on the changes are in the documentation here:
 
-http://linuxcnc.org/docs/devel/html/getting-started/updating-linuxcnc.html
+https://linuxcnc.org/docs/devel/html/getting-started/updating-linuxcnc.html
 
 Please keep an extra careful eye out for bugs and help us stabilize it
 for the next release.
 
  [github]: https://github.com/LinuxCNC/linuxcnc/issues
  [email]: https://sourceforge.net/p/emc/mailman
- [forum]: http://forum.linuxcnc.org/
+ [forum]: https://forum.linuxcnc.org/

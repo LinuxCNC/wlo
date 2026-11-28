@@ -9,6 +9,6 @@ before the software was even called LinuxCNC.  Much later, he used LinuxCNC to
 create these crazy-small screws for his glases frames (the US dime shown for
 scale is 18mm diameter): [Blog post][blog]
 
-<img src="http://timeguy.com/cradek-files/01432612268/ao-screws-done.jpg" style="max-width:380px; max-height: 600px">
+<img src="https://timeguy.com/cradek-files/01432612268/ao-screws-done.jpg" style="max-width:380px; max-height: 600px">
 
- [blog]: http://timeguy.com/cradek/01432612268
+ [blog]: https://timeguy.com/cradek/01432612268

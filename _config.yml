@@ -14,7 +14,7 @@ legal: |
     <p>The LinuxCNC project is not affiliated with UBUNTU.  UBUNTU is a
     registered trademark owned by Canonical Limited.</p>
 baseurl: ""
-url: "http://linuxcnc.org"
+url: "https://linuxcnc.org"
 exclude: [ scripts, README.md ]
 include: [ .htaccess ]
 

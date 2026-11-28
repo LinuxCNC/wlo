@@ -3,7 +3,7 @@
 # This is a CGI script that acceps a post-receive POST from github's "web
 # hook" system.  It fetches the wlo.git repo, checks out the ref, and
 # builds the Jekyll site.  Pushes to the master branch get deployed to
-# http://linuxcnc.org, pushes to other branches get deployed to
+# https://linuxcnc.org, pushes to other branches get deployed to
 # http://wlo-test.highlab.com.
 #
 
@@ -101,7 +101,7 @@ fi
 if [ "$REF_NAME" = "master" ]; then
     echo "branch is master, building and deploying to wlo"
     build_and_deploy_master
-    kgb push to master branch: http://linuxcnc.org/
+    kgb push to master branch: https://linuxcnc.org/
 else
     echo "branch is not master, building for local deployment"
     build_branch

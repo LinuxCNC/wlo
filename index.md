@@ -76,4 +76,4 @@ printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
   <p class="rss-subscribe">subscribe to Showcases <a href="{{ "/showcase.xml" | prepend: site.baseurl }}">via RSS</a></p>
 </div>
 
-[GPLv2]: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+[GPLv2]: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
