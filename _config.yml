@@ -24,3 +24,9 @@ permalink: pretty
 collections:
   showcase:
     output: true
+
+defaults:
+  - scope:
+      path: ##
+    values:
+      lang: en
