@@ -43,8 +43,7 @@ something of a half-way house between the other two versions. A similar
 package can be built for the Xenomai realtime kernel, but is not available
 as a pre-built package. 
 
-The links below point to the latest released images. Older releases can still be
-found [here](https://www.linuxcnc.org/iso/)
+The links below point to the latest released images. [Older ISO releases](https://linuxcnc.org/iso) are still available.
 
 ### LinuxCNC 2.9.10 Debian 13 Trixie PREEMPT-RT ISO
 (Download this then update to 2.9.10 with Synaptic or apt. 2.9.10 .iso image is WIP)
