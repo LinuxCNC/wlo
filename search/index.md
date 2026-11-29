@@ -2,6 +2,7 @@
 layout: page
 navbar: yes
 title: Search
+description: "Search utility for LinuxCNC which covers documentation, forum posts, and wiki pages."
 ---
 
 <script>

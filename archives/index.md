@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Archives
+description: "Archived documentation for LinuxCNC and EMC2."
 navbar: true
 joomla_id: 5
 joomla_url: archives

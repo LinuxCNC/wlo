@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Community
+description: "Communities for LinuxCNC users and developers, including spaces for support."
 navbar: true
 joomla_id: 4
 joomla_url: community

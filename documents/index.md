@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Documents
+description: "Documentation for LinuxCNC in HTML and PDF format, including development and older versions."
 navbar: true
 date: 2006-02-27 14:42:54.000000000 -07:00
 ---

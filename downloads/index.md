@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Downloads
+description: "Downloads for LinuxCNC images and packages, with links to install documentation."
 navbar: true
 joomla_id: 5
 joomla_url: downloads
