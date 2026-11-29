@@ -16,7 +16,10 @@ body {
   background-color: #ffffff;
 }
 
-center.releases a { padding-left: 12px; }
+.site-logo { text-align: center; }
+
+.releases { text-align: center; }
+.releases a { padding-left: 12px; }
 p + p { padding-top: 12px; }
 
 strong { font-weight: 600; }
@@ -109,6 +112,7 @@ a:visited { color: #205caa; }
   background-color: #fff;
 }
 
+.text-center { text-align: center; }
 
 /* Home styles */
 /* ----------------------------------------------------------*/

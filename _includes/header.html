@@ -1,10 +1,10 @@
 <header class="site-header">
 
-  <center>
+  <div class="site-logo">
     <a href="{{ site.baseurl }}/">
       <img src="{{ site.baseurl }}/images/linuxcnc_logo.png" width="170" height="124" alt="LinuxCNC Logo">
     </a>
-  </center>
+  </div>
 
   <div class="wrap">
 
@@ -32,7 +32,7 @@
 
   </div>
 
-  <center class="releases">
+  <div class="releases">
     {% if site.data.releases.size > 1 %}
         Current releases:
     {% else %}
@@ -41,6 +41,6 @@
     {% for release in site.data.releases %}
         <a href="{{site.baseurl}}/{{release.link}}">{{release.name}}</a>
     {% endfor %}
-  </center>
+  </div>
 
 </header>
