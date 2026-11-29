@@ -20,4 +20,3 @@ description: "Search utility for LinuxCNC which covers documentation, forum post
 Search the LinuxCNC documentation, forum, and wiki here.
 
 <gcse:search></gcse:search>
-

@@ -30,4 +30,3 @@ while read FROM TO REF; do
 done
 
 exit $RETVAL
-

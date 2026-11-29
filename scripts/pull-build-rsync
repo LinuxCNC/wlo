@@ -48,4 +48,3 @@ git checkout master
 git reset --hard origin/master
 
 exec scripts/pull-build-rsync
-

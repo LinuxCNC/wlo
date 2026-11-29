@@ -12,36 +12,36 @@ This page links to installers that will create a full, new Linux
 installation.
 
 For alternative installation methods, or instructions on installing these
-files see: 
+files see:
 [Getting LinuxCNC](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
 
 ## LinuxCNC 2.9 Downloads
 
-LinuxCNC requires a realtime kernel if it is to be used to control machinery. 
+LinuxCNC requires a realtime kernel if it is to be used to control machinery.
 There are two versions of the package, "linuxcnc-uspace" and "linuxcnc"
 
 "linuxcnc-uspace" is compatible with the preempt-rt realtime kernel, which
 is close to standard Linux. This version runs in userspace like most
-other applications and will run with any preempt-rt kernel. 
+other applications and will run with any preempt-rt kernel.
 
 "linuxcnc-uspace" will also run on a standard Linux kernel for use as a
-simulator, but it should not be used to control hardware. 
+simulator, but it should not be used to control hardware.
 
-"linuxcnc" (without a suffix) is a package which runs in kernel space 
+"linuxcnc" (without a suffix) is a package which runs in kernel space
 and needs a specific RTAI kernel, which we also supply. (ie the exact
 kernel version installed must match that which the package was built
 against.) The RTAI kernel is available from the LinuxCNC software repository
-and should be installed automatially as a dependency of the "linuxcnc" package.
+and should be installed automatically as a dependency of the "linuxcnc" package.
 In many cases the RTAI kernel will give better latency performance than
 preempt-rt, but note that it is only parallel-port controlled systems
 using software-based  stepping and/or encoder counting that need particularly
-good latency performance 
+good latency performance
 
 It is also possible to run linuxcnc-uspace, in user-space, with the RTAI
 kernel if the helper package "linuxcnc-uspace-rtai" is installed. This is
 something of a half-way house between the other two versions. A similar
 package can be built for the Xenomai realtime kernel, but is not available
-as a pre-built package. 
+as a pre-built package.
 
 The links below point to the latest released images. [Older ISO releases](https://linuxcnc.org/iso) are still available.
 
@@ -61,11 +61,11 @@ Note: An active internet connection is needed to install the Debian 13 ISO
 ### LinuxCNC 2.9.8 Debian 13 Trixie RTAI
 
 The more adventurous can install the Trixie ISO and then install the
-experimental RTAI kernel as described in 
+experimental RTAI kernel as described in
 [2.9 documents](https://linuxcnc.org/docs/2.9/html/getting-started/getting-linuxcnc.html#cha:Installing-RTAI)
 The kernel-mode RTAI installation can not be used with Mesa Ethernet-interfaced cards.
 In addition to the RTAI kernel you will also need the rtai-modules package and the linuxcnc package. Both can
-be downloaded by adding the linuxcnc 2.9-rt package repository as described in the link above. 
+be downloaded by adding the linuxcnc 2.9-rt package repository as described in the link above.
 
 
 ### LinuxCNC 2.9.8 Raspberry Pi 4/5 OS based on Debian Trixie
@@ -74,7 +74,7 @@ be downloaded by adding the linuxcnc 2.9-rt package repository as described in t
 Complete SD Card image for the Raspberry Pi 4/5 (It is not recommended to run LinuxCNC on the Pi3 or earlier) "Uspace" version compatible with Mesa Ethernet and SPI interface boards. The base install uses 6.5GB, but 16GB minimum SD card capacity is recommended.
 
 The .zip file is directly readable by the [Raspberry Pi imager application](https://www.raspberrypi.com/software/)
-A setup wizard will run on startup to configure username, password, WiFi etc. 
+A setup wizard will run on startup to configure username, password, WiFi etc.
 
 More information on downloading and installing is in the
 [LinuxCNC Documents](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
@@ -95,4 +95,3 @@ to have a compatible realtime kernel to control machinery.
 * [RTAI Kernel 5.4.279](https://www.linuxcnc.org/dists/trixie/base/binary-amd64/linux-image-5.4.279-rtai-amd64_5.4.279-rtai-amd64-1_amd64.deb)
 * [RTAI modules](https://www.linuxcnc.org/dists/trixie/base/binary-amd64/rtai-modules-5.4.279_5.3.3-linuxcnc_amd64.deb)
 * [Kernel Headers](https://www.linuxcnc.org/dists/trixie/base/binary-amd64/linux-headers-5.4.279-rtai-amd64_5.4.290-rtai-amd64-1_amd64.deb)
-

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 4-axis milling on a Cincinnati 
+title: 4-axis milling on a Cincinnati
 date: 2016-07-05 19:30:49.697461262-05:00
 ---
 Forum member LAIR82 has retrofitted this Cincinnati Milacron with 4 axes.  In

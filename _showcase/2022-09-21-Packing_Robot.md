@@ -5,7 +5,7 @@ date: 2022-05-15 18:17
 # date --rfc-3339=ns
 ---
 Spotted on Hackaday, a packing robot for Raspberry Pis controlled by
-LinuxCNC running on a Raspberry Pi.  
+LinuxCNC running on a Raspberry Pi.
 The blog post gives quite a detailed description of how the system is
 controlled using a mixture of Ruby scripting and the linuxcncrsh
 remote control interface.

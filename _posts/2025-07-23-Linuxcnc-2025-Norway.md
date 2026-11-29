@@ -32,25 +32,25 @@ Suggestions on how to improve the community experience
 4. Reference to local user groups
     - Hackspace in Hamburg (D) with Dominic
 5. Translations - update with newer version of po4a (Petter, Steffen)
-    - Fixed newline-error for false-positive itemizations 
+    - Fixed newline-error for false-positive itemizations
 
 How to improve our developers' experience
 1. Documentation
    - Folks do not like to have a large repository with too many languages, especially so as only fragments tend to be translated
    - Unclear when and how the documentation on the web pages is updated
 
-2. BuildBot2 to substitute BuildBot - The main buildbot can probably be retired, it is now only building for out-of-support OS variants. 
+2. BuildBot2 to substitute BuildBot - The main buildbot can probably be retired, it is now only building for out-of-support OS variants.
 
 3. Have all HAL-pins implemented as 64bit (Andy)
     - Reduces complexity
     - No effect on real time computing
     - It is the HAL pins, not the internal compute of whatever complex data schemes LinuxCNC may be confronted with
     - Perfect compatibility with all existing HAL files (unlike the current situation in Master with both 32 and 64-bit pins treated separately)
-    
+
 4. Use Pybind11 to auto-derive Python wrappers of C++ code - Rene
     - [https://github.com/pybind/pybind11](https://github.com/pybind/pybind11)
     - Reduces some 2000+ lines of wrapper code to 85 lines
-    
+
 Features that LinuxCNC is missing (or not?)
 1. Not: Embedded template library for real-time parts (Steffen)
     No dynamic memory is used in our real-time code
@@ -62,7 +62,3 @@ Another ongoing discussion is on Andy's intent to have HAL pins always as 64 bit
 René updated his patch introducing Pybind11 to semi-automatically create Python interfaces for our C++ code. That reduces some 2000+ lines of code. Hm. The key drawback is that pins that never change, i.e. "parameters", would need to go.
 
 In the context of Petter getting a new VHDL-implemented firmware for the Xilinx chip on the Mesa card, René and Steffen revisited the Yosys website and found that it now supports Spartan 6 [https://yosyshq.readthedocs.io/projects/yosys/en/0.46/cmd/synth_xilinx.html](https://yosyshq.readthedocs.io/projects/yosys/en/0.46/cmd/synth_xilinx.html). And there is a plugin for GHDL [https://ghdl.free.fr/](https://ghdl.free.fr/) for it. Seems like we are not too far away from producing the Mesa firmware with Open Source tools? Would anyone be up to investigate how far we can get already?
-
-
-
-
