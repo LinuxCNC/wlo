@@ -5,4 +5,6 @@ joomla_id: 22
 joomla_url: emc200-release
 date: 2006-05-07 17:20:09.000000000 -06:00
 ---
-The first official release version of EMC2 is called EMC2.0.0<br />  It has just been released, you can get it as a source package from <a href="https://sourceforge.net/project/showfiles.php?group_id=6744&amp;package_id=188858&amp;release_id=415485" target="_blank">sourceforge</a>, from <a href="http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2" target="_blank">CVS</a>, or as a precompiled package which works on Ubuntu as described <a href="index.php?option=com_content&amp;task=view&amp;id=2&amp;Itemid=4">here</a>. <br />
+The first official release version of EMC2 is called EMC2.0.0.
+
+It has just been released, you can get it as a source package from [sourceforge](https://sourceforge.net/project/showfiles.php?group_id=6744&package_id=188858&release_id=415485), from [CVS](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2), or as a precompiled package which works on Ubuntu [as described here](index.php?option=com_content&task=view&id=2&Itemid=4).
