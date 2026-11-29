@@ -1,8 +1,8 @@
 #!/bin/bash
 #
 # This is a CGI script that accepts a post-receive POST from github's "web
-# hook" system.  It fetches the wlo.git repo, checks out the ref, and
-# builds the Jekyll site.  Pushes to the master branch get deployed to
+# hook" system. It fetches the wlo.git repo, checks out the ref, and
+# builds the Jekyll site. Pushes to the master branch get deployed to
 # https://linuxcnc.org, pushes to other branches get deployed to
 # http://wlo-test.highlab.com.
 #
@@ -20,11 +20,11 @@ build_branch() {
     echo "building branch $REF_NAME (commit $AFTER)"
 
     DIR=$(mktemp --dir)
-    git clone $REPO $DIR 2>&1
+    git clone $REPO "$DIR" 2>&1
 
-    cd $DIR
+    cd "$DIR" || exit
 
-    git checkout $AFTER 2>&1
+    git checkout "$AFTER" 2>&1
     ./scripts/update-version
 
     cat  >| _extra_config.yml <<-END
@@ -32,10 +32,10 @@ url: "http://wlo-test.highlab.com"
 baseurl: "/$REF_NAME"
 END
 
-    jekyll build --config=_config.yml,_extra_config.yml --trace --destination=/var/www/html/$REF_NAME
+    jekyll build --config=_config.yml,_extra_config.yml --trace --destination=/var/www/html/"$REF_NAME"
 
     cd /
-    rm -rf $DIR
+    rm -rf "$DIR"
 }
 
 
@@ -43,19 +43,19 @@ build_and_deploy_master() {
     echo "building master (commit $AFTER)"
 
     DIR=$(mktemp --dir)
-    git clone $REPO $DIR
+    git clone $REPO "$DIR"
 
-    cd $DIR
+    cd "$DIR" || exit
 
-    git checkout $AFTER
+    git checkout "$AFTER"
     ./scripts/update-version
 
     jekyll build --trace
 
-    rsync -e 'ssh -i /var/www/.ssh/wlo' --archive --verbose $DIR/_site/ $RSYNC_DEST
+    rsync -e 'ssh -i /var/www/.ssh/wlo' --archive --verbose "$DIR"/_site/ "$RSYNC_DEST"
 
     cd /
-    rm -rf $DIR
+    rm -rf "$DIR"
 }
 
 
@@ -78,18 +78,18 @@ if [ -z "$CONTENT_LENGTH" ]; then
     exit 1
 fi
 
-read -r -n $CONTENT_LENGTH CONTENT_POST
+read -r -n "$CONTENT_LENGTH" CONTENT_POST
 
-REF=$(echo $CONTENT_POST | jq --raw-output .ref)
-REF_TYPE=$(dirname $REF)
-REF_NAME=$(basename $REF)
+REF=$(echo "$CONTENT_POST" | jq --raw-output .ref)
+REF_TYPE=$(dirname "$REF")
+REF_NAME=$(basename "$REF")
 
-DELETED=$(echo $CONTENT_POST | jq --raw-output .deleted)
-AFTER=$(echo $CONTENT_POST | jq --raw-output .after)
+DELETED=$(echo "$CONTENT_POST" | jq --raw-output .deleted)
+AFTER=$(echo "$CONTENT_POST" | jq --raw-output .after)
 
 if [ "$DELETED" = "true" ]; then
     echo "ref $REF deleted, no build action required"
-    kgb $REF_NAME branch deleted
+    kgb "$REF_NAME" branch deleted
     exit 0
 fi
 
@@ -105,7 +105,7 @@ if [ "$REF_NAME" = "master" ]; then
 else
     echo "branch is not master, building for local deployment"
     build_branch
-    kgb push to $REF_NAME branch: http://wlo-test.highlab.com/$REF_NAME
+    kgb push to "$REF_NAME" branch: http://wlo-test.highlab.com/"$REF_NAME"
 fi
 
 exit 0

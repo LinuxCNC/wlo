@@ -2,7 +2,7 @@
 
 #
 # Look in the jos_sections table for the defined section names, then import
-# each one in turn.  Also import section "0", which has no name?
+# each one in turn. Also import section "0", which has no name?
 #
 # In our Joomla config we have the following sections:
 #     1: News
