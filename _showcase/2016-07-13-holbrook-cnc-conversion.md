@@ -8,4 +8,4 @@ an ongoing project: a [CNC conversion for his Holbrook
 lathe](https://bodgesoc.blogspot.de/2015/08/holbrook1.html).
 
 <img src="https://forum.linuxcnc.org/media/kunena/attachments/723/IMG_2384.jpg"
-  style="max-width: 380px; max-height: 380px">
+  style="max-width: 380px; max-height: 380px" alt="Photo of Holbrook lathe">

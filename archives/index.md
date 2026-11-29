@@ -9,6 +9,7 @@ date: 2006-02-27 14:42:54.000000000 -07:00
 ---
 
 ## Document Archives
+
 * EMC2 2.0 [PDF Documents](https://linuxcnc.org/docs/2.0/)
 * EMC2 2.1 [PDF Documents](https://linuxcnc.org/docs/2.1/)
 * EMC2 2.2 [PDF Documents](https://linuxcnc.org/docs/2.2/) or
@@ -21,8 +22,6 @@ date: 2006-02-27 14:42:54.000000000 -07:00
   [HTML Documents](https://linuxcnc.org/docs/2.5/html/)
 * LinuxCNC 2.6 [PDF Documents](https://linuxcnc.org/docs/2.6/) or
   [HTML Documents](https://linuxcnc.org/docs/2.6/html/)
-
-
 
 ## Past Versions
 
