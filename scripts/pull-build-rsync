@@ -29,7 +29,7 @@ while : ; do
     MASTER_SHA=$(git rev-parse master)
     ORIGIN_MASTER_SHA=$(git rev-parse origin/master)
 
-    if [ $MASTER_SHA = $ORIGIN_MASTER_SHA ]; then
+    if [ "$MASTER_SHA" = "$ORIGIN_MASTER_SHA" ]; then
         echo "$(date +'%F %T')  master and origin/master are the same, nothing to do"
         sleep 60
     else
@@ -48,4 +48,3 @@ git checkout master
 git reset --hard origin/master
 
 exec scripts/pull-build-rsync
-

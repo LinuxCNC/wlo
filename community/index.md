@@ -1,28 +1,29 @@
 ---
 layout: page
 title: Community
+description: "Communities for LinuxCNC users and developers, including spaces for support."
 navbar: true
 joomla_id: 4
 joomla_url: community
 date: 2006-02-27 14:42:54.000000000 -07:00
 ---
 
-<center><em>
-All interactions in the LinuxCNC community are governed by the <a href="/CODE_OF_CONDUCT/">Code of Conduct</a>
-</em></center>
+<p class="text-center"><em>
+All interactions in the LinuxCNC community are governed by the <a href="/CODE_OF_CONDUCT">Code of Conduct</a>.
+</em></p>
 
 ## Users
 
-<center><em>
+<p class="text-center"><em>
 Use these methods for help setting up and using LinuxCNC, and for general
 CNC topics.
-</em></center>
+</em></p>
 
 * The LinuxCNC [Forum](https://forum.linuxcnc.org/) is a user maintained
   place to discuss LinuxCNC.
 
 * There is a [users' mailing
-  list](http://lists.sourceforge.net/lists/listinfo/emc-users) hosted
+  list](https://lists.sourceforge.net/lists/listinfo/emc-users) hosted
   and [archived](https://sourceforge.net/p/emc/mailman/emc-users/)
   at SourceForge.
 
@@ -44,16 +45,16 @@ CNC topics.
 
 ## Developers
 
-<center><em>
+<p class="text-center"><em>
 Use these methods to contribute to the development of LinuxCNC, including
 documentation, translation, new drivers and components.
-</em></center>
+</em></p>
 
 * Learn more about [Contributing to
 LinuxCNC](/docs/html/code/contributing-to-linuxcnc.html).
 
 * The primary means of communication is the [developers' mailing
-  list](http://lists.sourceforge.net/lists/listinfo/emc-developers) hosted
+  list](https://lists.sourceforge.net/lists/listinfo/emc-developers) hosted
   and [archived](https://sourceforge.net/p/emc/mailman/emc-developers/)
   at SourceForge.
 

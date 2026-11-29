@@ -8,7 +8,7 @@ category and other sources.
 
 Do you have a machine or project you'd like to see featured on the showcase?
 Post it in the [forum's "show your stuff" section][forum] or create an issue on
-our [website's github repository][github].  Submissions should consist of at
+our [website's github repository][github]. Submissions should consist of at
 least one photo or video, a short explanation, and include a link to the forum
 or a personal blog with more information.
 

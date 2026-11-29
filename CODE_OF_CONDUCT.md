@@ -1,5 +1,6 @@
 ---
 layout: page
+description: "Code of Conduct for the LinuxCNC community."
 ---
 <!--
 SPDX-FileCopyrightText: 2014 Coraline Ada Ehmke

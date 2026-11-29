@@ -1,12 +1,13 @@
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
     <meta name="viewport" content="width=device-width">
-    <meta name="description" content="{{ site.description }}">
-    <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+    {% assign meta_description = page.description | default: page.excerpt | default: site.description %}
+    <meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
+    <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
 
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
-    <link rel="shortcut icon" type="image/png" href="{{site.baseurl}}/favicon.png">
+    <link rel="stylesheet" href="{{ "/css/main.css" | relative_url }}">
+    <link rel="shortcut icon" type="image/png" href="{{ '/favicon.png' | relative_url }}">
 </head>

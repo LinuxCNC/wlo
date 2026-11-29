@@ -1,14 +1,12 @@
 <header class="site-header">
 
-  <center>
-    <a href="{{ site.baseurl }}/">
-      <img src="{{ site.baseurl }}/images/linuxcnc_logo.png">
+  <div class="site-logo">
+    <a href="{{ '/' | relative_url }}">
+      <img src="{{ '/images/linuxcnc_logo.png' | relative_url }}" width="170" height="124" alt="LinuxCNC Logo">
     </a>
-  </center>
+  </div>
 
   <div class="wrap">
-
-    <a class="site-title" href="{{ site.baseurl }}/">{{ site.title }}</a>
 
     <nav class="site-nav">
       <a href="#" class="menu-icon">
@@ -24,7 +22,7 @@
       </a>
       <div class="trigger">
         {% for page in site.pages %}
-          {% if page.navbar AND page.title %}<a class="page-link" href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>{% endif %}
+          {% if page.navbar AND page.title %}<a class="page-link" href="{{ page.url | relative_url }}">{{ page.title }}</a>{% endif %}
         {% endfor %}
         <a class="page-link" href="https://forum.linuxcnc.org/">Forum</a>
         <a class="page-link" href="http://wiki.linuxcnc.org/">Wiki</a>
@@ -34,15 +32,15 @@
 
   </div>
 
-  <center class="releases">
+  <div class="releases">
     {% if site.data.releases.size > 1 %}
         Current releases:
     {% else %}
         Current release:
     {% endif %}
     {% for release in site.data.releases %}
-        <a href="{{site.baseurl}}/{{release.link}}">{{release.name}}</a>
+        <a href="{{ release.link | prepend: '/' | relative_url }}">{{release.name}}</a>
     {% endfor %}
-  </center>
+  </div>
 
 </header>
