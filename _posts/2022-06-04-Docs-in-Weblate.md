@@ -12,4 +12,4 @@ language that they also speak.
 
 You can help!
 
-<https://hosted.weblate.org/projects/linuxcnc/linuxcnc-docs/>
+[hosted.weblate.org/projects/linuxcnc/linuxcnc-docs/](https://hosted.weblate.org/projects/linuxcnc/linuxcnc-docs/)

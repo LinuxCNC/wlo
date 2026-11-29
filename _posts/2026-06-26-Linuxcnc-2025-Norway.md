@@ -6,7 +6,7 @@ date: 2026-03-31 11:00:00.000000000 +00:00
 You are invited to a small LinuxCNC and free software fabrication
 workshop/gathering in Norway this summer, over the weekend starting
 June 26th, 2026. As last year, the gathering maintain a slightly
-broader scope and welcome people outside the LinuxCNC community.  It
+broader scope and welcome people outside the LinuxCNC community. It
 is organised as an unconference, where participants create the program
 upon arrival.
 
@@ -19,4 +19,4 @@ simple pad for food capacity planning. Please add yourself
 interested in showing up, and join the Signal group.
 
 Details and signup here:
-[http://www.hungry.com/~pere/blog/The_2026_LinuxCNC_Norwegian_Developer_Gathering.html](http://www.hungry.com/~pere/blog/The_2026_LinuxCNC_Norwegian_Developer_Gathering.html)
+[www.hungry.com/~pere/blog/The_2026_LinuxCNC_Norwegian_Developer_Gathering.html](http://www.hungry.com/~pere/blog/The_2026_LinuxCNC_Norwegian_Developer_Gathering.html)

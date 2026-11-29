@@ -6,7 +6,7 @@ date: 2016-08-16 10:47:19.469611178-05:00
 ---
 Forum member "gobo38" stopped by just the one time and showed us their milling
 machine converted from a 1987 "Gravograph VX" with some drivers that look
-totally homemade.  [Forum thread][forum]
+totally homemade. [Forum thread][forum]
 
 <img src="https://forum.linuxcnc.org/media/kunena/attachments/20984/IMG-20150510-WA0001.jpg" style="max-width:380px; max-height: 600px">
 

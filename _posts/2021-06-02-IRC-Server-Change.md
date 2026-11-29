@@ -10,7 +10,7 @@ Following the example of many prominent projects including
 [Wikipedia](https://meta.wikimedia.org/wiki/IRC/Migrating_to_Libera_Chat), and
 [Ubuntu](https://www.omgubuntu.co.uk/2021/05/ubuntu-irc-moves-to-libera-chat),
 the LinuxCNC project is shifting its primary real-time chat presence to the new
-[Libera.chat](https://libera.chat) IRC service.  See the [community
+[Libera.chat](https://libera.chat) IRC service. See the [community
 page](https://www.linuxcnc.org/community/) for information on how to connect,
 including directly in your web browser.
 
