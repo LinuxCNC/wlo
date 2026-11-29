@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Downloads
+description: "Downloads for LinuxCNC images and packages, with links to install documentation."
 navbar: true
 joomla_id: 5
 joomla_url: downloads
@@ -12,7 +13,7 @@ installation.
 
 For alternative installation methods, or instructions on installing these
 files see: 
-[Getting LinuxCNC](http://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
+[Getting LinuxCNC](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
 
 ## LinuxCNC 2.9 Downloads
 
@@ -42,8 +43,7 @@ something of a half-way house between the other two versions. A similar
 package can be built for the Xenomai realtime kernel, but is not available
 as a pre-built package. 
 
-The links below point to the latest released images. Older releases can still be
-found [here](https://www.linuxcnc.org/iso/)
+The links below point to the latest released images. [Older ISO releases](https://linuxcnc.org/iso) are still available.
 
 ### LinuxCNC 2.9.10 Debian 13 Trixie PREEMPT-RT ISO
 (Download this then update to 2.9.10 with Synaptic or apt. 2.9.10 .iso image is WIP)
@@ -62,7 +62,7 @@ Note: An active internet connection is needed to install the Debian 13 ISO
 
 The more adventurous can install the Trixie ISO and then install the
 experimental RTAI kernel as described in 
-[2.9 documents](http://linuxcnc.org/docs/2.9/html/getting-started/getting-linuxcnc.html#cha:Installing-RTAI)
+[2.9 documents](https://linuxcnc.org/docs/2.9/html/getting-started/getting-linuxcnc.html#cha:Installing-RTAI)
 The kernel-mode RTAI installation can not be used with Mesa Ethernet-interfaced cards.
 In addition to the RTAI kernel you will also need the rtai-modules package and the linuxcnc package. Both can
 be downloaded by adding the linuxcnc 2.9-rt package repository as described in the link above. 
@@ -77,7 +77,7 @@ The .zip file is directly readable by the [Raspberry Pi imager application](http
 A setup wizard will run on startup to configure username, password, WiFi etc. 
 
 More information on downloading and installing is in the
-[LinuxCNC Documents](http://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
+[LinuxCNC Documents](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
 
 
 ## LinuxCNC Packages

@@ -5,8 +5,7 @@ title: LinuxCNC
 
 {% if site.data.version %}<!-- site built from {{ site.data.version }} -->{% endif %}
 
-<div><img src="images/screen_thumb.png" border="0" alt=" " width="350"
-height="250" style="float:right" /></div>
+<div><img src="images/screen_thumb.png" alt="Screenshot of various LinuxCNC UI pages" width="350" height="250" style="float:right"></div>
 
 LinuxCNC controls CNC machines. It can drive milling machines, lathes, 3D
 printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
@@ -36,13 +35,13 @@ printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
     {% for post in site.posts limit:10 %}
       <li>
         <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+        <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
       </li>
     {% endfor %}
       <li><a class="post-link" href="news/">Older news…</a></li>
   </ul>
 
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
+  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
 </div>
 
 <div class="posts" id="site-showcase">
@@ -56,7 +55,7 @@ printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
   {% for post in showcase reversed limit:1 %}
     <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
     <h2>
-      <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
+      <a class="post-link" href="{{ post.url | relative_url }}">
         {{ post.title }}
       </a>
     </h2>
@@ -68,12 +67,12 @@ printers, laser cutters, plasma cutters, robot arms, hexapods, and more.
     {% for post in showcase limit:4 offset:1 %}
       <li>
         <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+        <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
       </li>
     {% endfor %}
       <li><a class="post-link" href="showcase/">Older showcases…</a></li>
   </ul>
-  <p class="rss-subscribe">subscribe to Showcases <a href="{{ "/showcase.xml" | prepend: site.baseurl }}">via RSS</a></p>
+  <p class="rss-subscribe">subscribe to Showcases <a href="{{ "/showcase.xml" | relative_url }}">via RSS</a></p>
 </div>
 
-[GPLv2]: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+[GPLv2]: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
