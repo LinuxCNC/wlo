@@ -17,7 +17,7 @@ files see:
 ## LinuxCNC 2.9 Downloads
 
 LinuxCNC requires a realtime kernel if it is to be used to control machinery.
-There are two versions of the package, "linuxcnc-uspace" and "linuxcnc"
+There are two versions of the package, "linuxcnc-uspace" and "linuxcnc".
 
 "linuxcnc-uspace" is compatible with the preempt-rt realtime kernel, which
 is close to standard Linux. This version runs in userspace like most
@@ -34,7 +34,7 @@ and should be installed automatically as a dependency of the "linuxcnc" package.
 In many cases the RTAI kernel will give better latency performance than
 preempt-rt, but note that it is only parallel-port controlled systems
 using software-based  stepping and/or encoder counting that need particularly
-good latency performance
+good latency performance.
 
 It is also possible to run linuxcnc-uspace, in user-space, with the RTAI
 kernel if the helper package "linuxcnc-uspace-rtai" is installed. This is
@@ -76,7 +76,7 @@ The .zip file is directly readable by the [Raspberry Pi imager application](http
 A setup wizard will run on startup to configure username, password, WiFi etc.
 
 More information on downloading and installing is in the
-[LinuxCNC Documents](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
+[LinuxCNC Documents](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html).
 
 ## LinuxCNC Packages
 
