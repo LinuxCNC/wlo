@@ -13,8 +13,8 @@ layout: null
     <generator>Jekyll v{{ jekyll.version }}</generator>
     {% comment %}
         A bug in liquid means that you have to do this dance to reverse and
-        limit or offset a list.  They haven't applied a fix for it due to backwards
-        compatibility concerns.  https://github.com/Shopify/liquid/pull/456
+        limit or offset a list. They haven't applied a fix for it due to backwards
+        compatibility concerns. https://github.com/Shopify/liquid/pull/456
     {% endcomment %}
     {% assign showcase = site.showcase | sort: 'date' | reverse %}
     {% for post in showcase limit:10 %}
