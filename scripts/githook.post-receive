@@ -23,7 +23,7 @@ while read FROM TO REF; do
         # jekyll failed to build the site
         RETVAL=1
     else
-        # jekyll suceeded
+        # jekyll succeeded
         rsync --archive --quiet $BUILD_DIR/_site/ $WEBSITE
     fi
     rm -rf $BUILD_DIR

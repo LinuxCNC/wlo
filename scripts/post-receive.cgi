@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# This is a CGI script that acceps a post-receive POST from github's "web
+# This is a CGI script that accepts a post-receive POST from github's "web
 # hook" system.  It fetches the wlo.git repo, checks out the ref, and
 # builds the Jekyll site.  Pushes to the master branch get deployed to
 # https://linuxcnc.org, pushes to other branches get deployed to
