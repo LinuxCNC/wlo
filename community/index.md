@@ -9,7 +9,7 @@ date: 2006-02-27 14:42:54.000000000 -07:00
 ---
 
 <p class="text-center"><em>
-All interactions in the LinuxCNC community are governed by the <a href="/CODE_OF_CONDUCT/">Code of Conduct</a>
+All interactions in the LinuxCNC community are governed by the [Code of Conduct](/CODE_OF_CONDUCT/)
 </em></p>
 
 ## Users

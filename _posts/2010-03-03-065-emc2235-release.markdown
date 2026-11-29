@@ -5,4 +5,6 @@ joomla_id: 65
 joomla_url: emc2235-release
 date: 2010-03-03 05:26:05.000000000 -07:00
 ---
-<div>A fresh bugfix release (<a href="https://sourceforge.net/projects/emc/files/emc2/emc2_2.3.5/emc2_2.3.5.release-notes/download" target="_blank">Changelog</a>). You can get it: as a source package from&nbsp;<a href="https://prdownloads.sourceforge.net/emc/emc2_2.3.5.tar.gz?download">sourceforge</a>, from&nbsp;<a href="http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2" target="_blank">Git</a>&nbsp;, or as a precompiled package which works on Ubuntu as described&nbsp;<a href="content/view/2/4/lang,en/">here</a>.</div>
+A fresh bugfix release ([Changelog](https://sourceforge.net/projects/emc/files/emc2/emc2_2.3.5/emc2_2.3.5.release-notes/download)).
+
+You can get it: as a source package from [sourceforge](https://prdownloads.sourceforge.net/emc/emc2_2.3.5.tar.gz?download), from [Git](http://wiki.linuxcnc.org/cgi-bin/emcinfo.pl?Installing_EMC2), or as a precompiled package which works on Ubuntu [as described here](content/view/2/4/lang,en/).

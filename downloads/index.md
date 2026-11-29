@@ -7,7 +7,6 @@ joomla_id: 5
 joomla_url: downloads
 date: 2006-02-27 14:42:54.000000000 -07:00
 ---
-
 This page links to installers that will create a full, new Linux
 installation.
 
@@ -46,6 +45,7 @@ as a pre-built package.
 The links below point to the latest released images. [Older ISO releases](https://linuxcnc.org/iso) are still available.
 
 ### LinuxCNC 2.9.10 Debian 13 Trixie PREEMPT-RT ISO
+
 (Download this then update to 2.9.10 with Synaptic or apt. 2.9.10 .iso image is WIP)
 [Debian 13 Trixie PREEMPT-RT ISO](https://www.linuxcnc.org/iso/linuxcnc_2.9.10-amd64.hybrid.iso)
 The Debian 13 Trixie ISO will install a full Debian system with the required
@@ -67,7 +67,6 @@ The kernel-mode RTAI installation can not be used with Mesa Ethernet-interfaced 
 In addition to the RTAI kernel you will also need the rtai-modules package and the linuxcnc package. Both can
 be downloaded by adding the linuxcnc 2.9-rt package repository as described in the link above.
 
-
 ### LinuxCNC 2.9.8 Raspberry Pi 4/5 OS based on Debian Trixie
 
 [Raspberry Pi 4/5 SD Card Image](https://www.linuxcnc.org/iso/image_2026-01-21-raspios-lcnc-2.9.8-trixie-arm64.zip)] (MD5SUM 705b7f3c2f7b385f6cb094d05e01070e)
@@ -78,7 +77,6 @@ A setup wizard will run on startup to configure username, password, WiFi etc.
 
 More information on downloading and installing is in the
 [LinuxCNC Documents](https://linuxcnc.org/docs/stable/html/getting-started/getting-linuxcnc.html)
-
 
 ## LinuxCNC Packages
 
