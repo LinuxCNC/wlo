@@ -11,7 +11,7 @@ Some folks decided to assemble a booth to promote and distribute EMC.
 
 On Saturday, the booth almost always had a visitor, and often groups of visitors watching the live CNC demo (on an EMCO F1 mill, milling wax or air), a video of a 5-axis milling machine from Belgium mounted photos of various machines running EMC that lined the back and one side of the booth.
 
-<iframe width="425" height="350" src="https://www.youtube.com/embed/DjPCEpZybXs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtubePlayer.html id='DjPCEpZybXs' %}
 
 Sunday there were far fewer visitors to the show, perhaps 1/3 at most of Saturday's attendance, but still some interest, and the opportunity to have more in-depth discussions with visitors.
 

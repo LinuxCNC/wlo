@@ -6,7 +6,7 @@ date: 2019-07-19 16:37
 ---
 If you were wondering what 5-Axis TCP kinematics could do, this is a good demonstration.
 The tool continues to run through a simple pattern of squares while the workpiece rotates and tilts underneath it.
-<div>
+
 [Forum Link](https://forum.linuxcnc.org/10-advanced-configuration/31813-tcp-5-axis-kinematics?start=120#139881)
-</div>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MC0EnJ4XK2M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+{% include youtubePlayer.html id='MC0EnJ4XK2M' %}

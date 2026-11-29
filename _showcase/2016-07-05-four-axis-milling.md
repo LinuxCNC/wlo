@@ -9,4 +9,4 @@ this video, you can see a sample of the rotary axis, and a glimpse of the
 you can see the toolchanger in action. It is controlled with the Coursel
 Component "and a pretty heft chunk of ladder logic."
 
-<iframe width="425" height="344" src="https://www.youtube.com/embed/-fjYf1_PyBw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtubePlayer.html id='-fjYf1_PyBw' %}
