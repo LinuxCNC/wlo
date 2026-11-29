@@ -1,3 +1,25 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/jekyll .
 {
-  "image": "mcr.microsoft.com/devcontainers/jekyll:bookworm"
+  "name": "linuxcnc-webpage",
+
+  "image": "mcr.microsoft.com/devcontainers/jekyll:bookworm",
+
+  // More info: https://containers.dev/features.
+  "features": {
+    "ghcr.io/devcontainers-extra/features/prek:1": {}
+  },
+
+  // Use 'postCreateCommand' to run commands after the container is created.
+	"postCreateCommand": ".devcontainer/post-create.sh",
+
+  // Configure tool-specific properties.
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"DavidAnson.vscode-markdownlint",
+        "timonwong.shellcheck"
+			]
+		}
+	}
 }
